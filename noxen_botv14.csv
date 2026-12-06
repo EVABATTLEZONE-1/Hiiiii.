@@ -1,5 +1,5 @@
-﻿"command","help","need_reply","auto_retry_time","folder","answer","keyboard","aliases","group","code"
-"*","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+command,help,answer,aliases,keyboard,scenarios,group,need_reply,auto_retry
+*,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -433,8 +433,8 @@ try {
 } catch (err) {
   try { __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Kripya /start type karein."", { parse_mode: ""HTML"" }); } catch (e) {}
 }
-"
-"/addbal","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/addbal,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -634,8 +634,8 @@ if (requesterId === admin_id || isCoAdmin) {
 } else {
     __bsend(""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> You are not authorized to use this command."", { parse_mode: ""HTML"" });
 }
-"
-"/addbal_all","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/addbal_all,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -859,8 +859,8 @@ if (requesterId === admin_id || isCoAdmin) {
 } else {
     __bsend(""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> You are not authorized to use this command."", { parse_mode: ""HTML"" });
 }
-"
-"/addbal_binance","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/addbal_binance,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -1082,8 +1082,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/addbal_binance_approve","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addbal_binance_approve,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -1235,8 +1235,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/addbal_binance_paid","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addbal_binance_paid,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -1374,8 +1374,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/addbal_upi","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/addbal_upi,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -1563,8 +1563,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/addcat","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addcat,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -1741,8 +1741,8 @@ try {
 } catch (e) {
   __bsend(""Error in Add Category: "" + e.message);
 }
-"
-"/addcat_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addcat_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -1876,8 +1876,8 @@ try {
 } catch(e) {
   __bsend(""Error in Add Category: "" + e.message);
 }
-"
-"/addfund","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/addfund,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -2097,8 +2097,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/addkey","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addkey,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -2288,8 +2288,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Add Key Error:</b> <code>"" + String(err.message || err) + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/addpanelreseller","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addpanelreseller,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -2439,8 +2439,8 @@ function getPanels(uid) { var x = Bot.getProperty(""panel_reseller_"" + uid); re
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/addplan","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addplan,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -2976,8 +2976,8 @@ __bsend(msg, {
     [btn(""Add Plan menu"", ""/addplan"", ""primary"", ""plan""), btn(""Back to Admin"", ""/admin"", ""danger"", ""back"")]
   ] })
 });
-"
-"/addproduct","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addproduct,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -3208,8 +3208,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Add Product Error:</b> <code>"" + String(err.message || err) + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/addreseller","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addreseller,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -3333,8 +3333,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/addreseller_info","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addreseller_info,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -3438,8 +3438,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/addstock_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/addstock_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -3616,8 +3616,8 @@ try {
 } catch(e) {
   __bsend(""Error: "" + e.message);
 }
-"
-"/admin","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/admin,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4001,8 +4001,8 @@ try {
 } catch (err) {
   __bsend(""Admin Panel Premium Cluster Error: "" + err.message);
 }
-"
-"/admin_help","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/admin_help,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4200,8 +4200,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Admin Help Error: "" + err.message);
 }
-"
-"/allkey","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/allkey,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4352,8 +4352,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Master Inventory Render Error: "" + err.message);
 }
-"
-"/allstocks","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/allstocks,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4471,8 +4471,8 @@ try {
   var backupId = (user && user.telegramid) ? user.telegramid : ""8777129138"";
   __T.sendMessage({ chat_id: backupId, text: ""⚠️ System Runtime Error: "" + e.message });
 }
-"
-"/androidid","","false","","","","","/set_android_id","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/androidid,,,/set_android_id,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -4602,8 +4602,8 @@ try {
   User.setProperty(""android_id"", aid, ""string"");
   __bsend(__tw(""81d0c23"", [""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> <b>Android ID save ho gayi:</b> <code>"", {h: (aid), n: ""aid""}, ""</code>\n\nAb dobara Buy karein.""]), { parse_mode: ""HTML"" });
 } catch (e) { __bsend(""⚠️ Android ID Error: "" + e.message); }
-"
-"/androidreq","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/androidreq,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4712,8 +4712,8 @@ try {
   Bot.setProperty(""stored_products"", products, ""json"");
   __bsend(""✅ <b>Android ID "" + (on ? ""REQUIRED"" : ""optional"") + ""</b>\nProduct: <code>"" + names.join("", "") + ""</code> (ID "" + pid + "")"", { parse_mode: ""HTML"" });
 } catch (e) { __bsend(""⚠️ androidreq error: "" + e.message); }
-"
-"/api_section","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/api_section,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -4847,8 +4847,8 @@ try {
   if (!shown) __T.sendMessage({ chat_id: uid, text: text, parse_mode: ""HTML"", reply_markup: markup });
   if (queryId) { try { Api.answerCallbackQuery({ callback_query_id: queryId }); } catch (e) {} }
 } catch (e) { __bsend(""⚠️ API Section Error: "" + e.message); }
-"
-"/api_wiz","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/api_wiz,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5070,8 +5070,8 @@ try {
   if (act === ""__txt"") { advance(w, rest); return; }
   ans();
 } catch (e) { __bsend(""⚠️ API Wizard Error: "" + e.message); }
-"
-"/apiadd","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/apiadd,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5178,8 +5178,8 @@ try {
 
   __bsend(""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> <b>API Added</b>\n\nID: <code>""+id+""</code>\nName: <b>""+name+""</b>\nMode: <code>""+mode+""</code>\nAndroid ID: <code>""+(androidRequired?""Required"":""Optional"")+""</code>"",{parse_mode:""HTML""});
 } catch(e) { __bsend(""⚠️ API Add Error: ""+e.message); }
-"
-"/apidelete","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/apidelete,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5272,9 +5272,9 @@ try {
   delete reg[id]; Bot.setProperty(""api_registry"",reg,""json"");
   __bsend(""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> API <code>""+id+""</code> removed."",{parse_mode:""HTML""});
 } catch(e){__bsend(""⚠️ API Delete Error: ""+e.message);}
-"
-"/apihelp","","false","","","","","","",""
-"/apilist","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/apihelp,,,,,,,false,
+/apilist,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5438,8 +5438,8 @@ try {
   show(t, rows);
   if (queryId) { try { Api.answerCallbackQuery({ callback_query_id: queryId }); } catch (e) {} }
 } catch (e) { __bsend(""⚠️ API List Error: "" + e.message); }
-"
-"/apiset","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/apiset,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5532,8 +5532,8 @@ try {
   Bot.setProperty(""active_reseller_api"",id,""string"");
   __bsend(""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> Active reseller API set to <code>""+id+""</code>\nAll external reseller purchases will use this API."",{parse_mode:""HTML""});
 } catch(e){__bsend(""⚠️ API Set Error: ""+e.message);}
-"
-"/apiupdate","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/apiupdate,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -5642,8 +5642,8 @@ try {
   reg[id].updated_at=new Date().toISOString(); Bot.setProperty(""api_registry"",reg,""json"");
   __bsend(""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> <b>API Updated</b>\n<code>""+id+""</code> → <b>""+field+""</b>"",{parse_mode:""HTML""});
 } catch(e){__bsend(""⚠️ API Update Error: ""+e.message);}
-"
-"/apply_coupon","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/apply_coupon,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -5801,8 +5801,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/autocheck","","false","","","","","","","// =========================================================
+",,false,
+/autocheck,,,,,"// =========================================================
 // AUTO PAYMENT POLLER (step 1/2) - HexPay
 // Har 3 second me HexPay status API check hoti hai (har call par gateway
 // payment mail turant padhta hai => paid hone ke 3-4 sec me verify).
@@ -5829,8 +5829,8 @@ try {
     error: ""/onAutoCheck""
   });
 } catch (err) {}
-"
-"/back","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/back,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -6243,8 +6243,8 @@ multiColorKeyboard.push(
 } catch (globalException) {
   __bsend(""<tg-emoji emoji-id='6219547832169273793'>🛑</tg-emoji> <b>Dashboard Debug Error:</b> <code>"" + globalException.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/balance","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/balance,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -6399,8 +6399,8 @@ try {
 } catch (err) {
     __bsend(""⚠️ *Error:* "" + err.message, { parse_mode: ""Markdown"" });
 }
-"
-"/broadcast","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/broadcast,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -6508,8 +6508,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/buy_hack","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/buy_hack,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -6794,8 +6794,8 @@ if (productButtons.length === 0) {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Shop Menu Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/buy_hack_cat","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/buy_hack_cat,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -7117,8 +7117,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Shop Menu Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/buyitem","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/buyitem,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -7460,8 +7460,8 @@ try {
     try { __T.sendMessage({ chat_id: errChatId, text: ""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> <b>Error:</b> <code>"" + e.message + ""</code>"", parse_mode: ""HTML"" }); } catch (fatal) {}
   }
 }
-"
-"/cancel_addproduct","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/cancel_addproduct,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -7573,8 +7573,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ "" + String(err.message || err));
 }
-"
-"/cancel_buy","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/cancel_buy,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -7747,8 +7747,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/cancel_order","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/cancel_order,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -7888,8 +7888,8 @@ try {
 } catch (err) {
   __bsend(""✖ <b>Order Cancelled.</b>"", { parse_mode: ""HTML"" });
 }
-"
-"/cancel_ownership_transfer","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/cancel_ownership_transfer,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -8007,8 +8007,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/cancel_plan_buy","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/cancel_plan_buy,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -8166,8 +8166,8 @@ try {
 } catch (e) {
   __bsend(""⚠️ Error: "" + e.message);
 }
-"
-"/cancel_topup","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/cancel_topup,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -8356,8 +8356,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/check","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/check,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -8506,8 +8506,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/check_buy","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/check_buy,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -8665,8 +8665,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Error:</b> "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/check_force_join","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/check_force_join,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -8810,8 +8810,8 @@ try {
   if (queryId) { try { Api.answerCallbackQuery({ callback_query_id: queryId, text: ""Please try again in a moment."", show_alert: true }); } catch (e) {} }
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Channel check failed.</b> Please make sure the bot is an admin in the configured channel."", { parse_mode: ""HTML"" });
 }
-"
-"/check_users","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/check_users,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -9008,8 +9008,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6219547832169273793'>🛑</tg-emoji> <b>User Audit Error:</b> <code>"" + String(err.message).replace(/&/g, ""&amp;"").replace(/</g, ""&lt;"") + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/checkbal","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/checkbal,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -9199,8 +9199,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/clearpanelprice","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/clearpanelprice,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -9408,8 +9408,8 @@ function planSuffix(p) {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/clearstock","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/clearstock,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -9599,8 +9599,8 @@ try {
     { parse_mode: ""HTML"" }
   );
 }
-"
-"/cleartext","","false","","","","","","","// 🧹 /cleartext — saare text badlav hata kar bot ko original text par lao
+",,false,
+/cleartext,,,,,"// 🧹 /cleartext — saare text badlav hata kar bot ko original text par lao
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -9639,8 +9639,8 @@ try {
   say(""🧹 Saare text badlav hata diye. Bot ab original text par hai."");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /cleartext error: "" + e.message }); }
 
-"
-"/confirm_buyitem","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/confirm_buyitem,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -10353,8 +10353,8 @@ try {
     try { __T.sendMessage({ chat_id: errChatId, text: ""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> <b>Error:</b> <code>"" + e.message + ""</code>"", parse_mode: ""HTML"" }); } catch (fatal) {}
   }
 }
-"
-"/confirm_delete_stock","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/confirm_delete_stock,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -10527,8 +10527,8 @@ try {
 } catch (e) {
   __bsend(""Delete Callback Error: "" + e.message);
 }
-"
-"/confirm_ownership_transfer","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/confirm_ownership_transfer,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -10647,8 +10647,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/confirm_rem_prod","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/confirm_rem_prod,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -10825,8 +10825,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Execution Error: "" + err.message);
 }
-"
-"/confirm_rem_stock","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/confirm_rem_stock,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -10948,8 +10948,8 @@ try {
 } catch (e) {
   __bsend(""Error: "" + e.message);
 }
-"
-"/confirm_reseller_upgrade","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/confirm_reseller_upgrade,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -11215,8 +11215,8 @@ try {
     ""</code>""
   );
 }
-"
-"/coupons","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/coupons,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -11353,8 +11353,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/custom_stars_amount","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/custom_stars_amount,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -11460,8 +11460,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/daily_report","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/daily_report,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -11721,8 +11721,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6219547832169273793'>🛑</tg-emoji> <b>Report Error:</b> <code>"" + String(err.message).replace(/&/g, ""&amp;"").replace(/</g, ""&lt;"") + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/dailygift","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/dailygift,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -11943,8 +11943,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Daily Gift System Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/delete_coupon","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/delete_coupon,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -12056,8 +12056,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/deletekey_now","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/deletekey_now,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -12262,8 +12262,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/delmsg","","false","","","","","","","// 🧹 /delmsg — kisi message ko baad me delete karta hai (Bot.run se). Retry sirf ek baar.
+",,false,
+/delmsg,,,,,"// 🧹 /delmsg — kisi message ko baad me delete karta hai (Bot.run se). Retry sirf ek baar.
 try {
   var __cid = String((options && options.chatId) || """");
   var __mid = Number((options && options.mid) || 0);
@@ -12278,8 +12278,8 @@ try {
   }
 } catch (__e) {}
 
-"
-"/deltext","","false","","","","","","","// 🗑️ /deltext N — ek text badlav hatao
+",,false,
+/deltext,,,,,"// 🗑️ /deltext N — ek text badlav hatao
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -12319,8 +12319,8 @@ try {
   say(""🗑️ Hata diya: <code>"" + esc(gone[0]).slice(0, 100) + ""</code>\nBaaki badlav: "" + L.length);
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /deltext error: "" + e.message }); }
 
-"
-"/deposit_stars","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/deposit_stars,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -12516,8 +12516,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/dismiss_msg","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/dismiss_msg,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -12627,8 +12627,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error: "" + err.message);
 }
-"
-"/download_updates","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/download_updates,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -12792,8 +12792,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/editplan","","false","","","","","/editprice","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/editplan,,,/editprice,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -13030,8 +13030,8 @@ __bsend(
   ""🤝 Reseller: ₹"" + oldR + "" → ₹"" + Number(plan.reseller_price),
   { parse_mode: ""HTML"" }
 );
-"
-"/emojiid","","false","","","","","","","// 🆔 /emojiid — kisi bot message ke premium emoji ki ID batata hai.
+",,false,
+/emojiid,,,,,"// 🆔 /emojiid — kisi bot message ke premium emoji ki ID batata hai.
 // Use: bot ke message par REPLY karke /emojiid bhejo (ya /emojiid ke saath premium emoji type karo).
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
@@ -13079,8 +13079,8 @@ try {
   say(""<b>🆔 Premium emoji IDs</b>\n\n"" + out.join(""\n"") + ""\n\nBadalne ke liye:\n<code>/setemoji PURANI_ID | NAYA_PREMIUM_EMOJI</code>"");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /emojiid error: "" + e.message }); }
 
-"
-"/execute_id_buy","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/execute_id_buy,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -13534,8 +13534,8 @@ try {
 } catch(e) {
   __bsend(""Critical Execution Failure Module Error: "" + e.message);
 }
-"
-"/expiry_hook","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/expiry_hook,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -13718,8 +13718,8 @@ try {
   if (totalSec > DAY + 60) schedule(""d1"", totalSec - DAY);      // 1 din pehle
   if (totalSec >= DAY) schedule(""exp"", totalSec + DAY);         // expire ke 1 din baad
 } catch (err) {}
-"
-"/expiry_remind","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/expiry_remind,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -13878,8 +13878,8 @@ try {
     reply_markup: JSON.stringify({ inline_keyboard: buttons })
   });
 } catch (err) {}
-"
-"/expiry_stop","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/expiry_stop,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -13964,8 +13964,8 @@ try {
   var qid = request ? (request.id || (request.callback_query && request.callback_query.id)) : null;
   if (qid) { try { Api.answerCallbackQuery({ callback_query_id: String(qid) }); } catch (e) {} }
 } catch (err) {}
-"
-"/exportbot","","false","","","","","","","// 📦 /exportbot — save ki hui bot code ZIP bhejta hai
+",,false,
+/exportbot,,,,,"// 📦 /exportbot — save ki hui bot code ZIP bhejta hai
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -14016,8 +14016,8 @@ try {
   if (r && r.ok === false) { say(""❌ Zip nahi bhej paya: "" + esc(r.description || ""unknown"") + ""\nZip dobara save karo (/setexport).""); }
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /exportbot error: "" + e.message }); }
 
-"
-"/exporttext","","false","","","","","","","// 📤 /exporttext — saare badlav copy-paste commands ke roop me (backup / naye bot me dobara lagane ke liye)
+",,false,
+/exporttext,,,,,"// 📤 /exporttext — saare badlav copy-paste commands ke roop me (backup / naye bot me dobara lagane ke liye)
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -14063,8 +14063,8 @@ try {
   for (var p = 0; p < parts.length; p++) { say(""<pre>"" + esc(parts[p]) + ""</pre>""); }
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /exporttext error: "" + e.message }); }
 
-"
-"/festival","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/festival,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -14519,8 +14519,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Festival Error: "" + err.message);
 }
-"
-"/ff_id_menu","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/ff_id_menu,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -14740,8 +14740,8 @@ try {
     parse_mode: ""HTML""
   });
 }
-"
-"/fj_section","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/fj_section,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -15108,8 +15108,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Force Join Manager Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/gencoupon","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/gencoupon,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -15217,8 +15217,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/history_receipt","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/history_receipt,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -15381,8 +15381,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Receipt Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/how","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/how,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -15539,8 +15539,8 @@ try {
   });
 
 } catch (err) {}
-"
-"/install_guide","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/install_guide,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -15668,8 +15668,8 @@ try {
 
   __T.sendMessage({ chat_id: String(chatId), text: text, parse_mode: ""HTML"", reply_markup: JSON.stringify({ inline_keyboard: rows }) });
 } catch (err) {}
-"
-"/listtext","","false","","","","","","","// 📋 /listtext — saare text badlav dikhata hai
+",,false,
+/listtext,,,,,"// 📋 /listtext — saare text badlav dikhata hai
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -15713,8 +15713,8 @@ try {
   say(out);
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /listtext error: "" + e.message }); }
 
-"
-"/ludospin","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/ludospin,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -15923,8 +15923,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Spin System Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/manage_btnmgr","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/manage_btnmgr,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -16069,8 +16069,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/manage_coadmin","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/manage_coadmin,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -16232,8 +16232,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/managebuttons","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/managebuttons,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -16474,8 +16474,8 @@ try {
 } catch (e) {
   __bsend(""⚠️ Manage Buttons Error: "" + e.message);
 }
-"
-"/menu","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/menu,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -16685,8 +16685,8 @@ try {
 } catch (globalException) {
   __bsend(""<tg-emoji emoji-id='6219547832169273793'>🛑</tg-emoji> <b>Menu Debug Error:</b> <code>"" + globalException.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/mykey","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/mykey,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -16908,8 +16908,8 @@ try {
     // ✅ FIX: ab error silently hide nahi hoti — user ko dikhti hai
     try { __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> My Keys Error: "" + err.message, { parse_mode: ""HTML"" }); } catch (e) {}
 }
-"
-"/myreseller","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/myreseller,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -17048,8 +17048,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/normalprice","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/normalprice,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -17274,8 +17274,8 @@ __bsend(
   ""💵 ₹"" + oldP + "" → ₹"" + newPrice,
   { parse_mode: ""HTML"" }
 );
-"
-"/normalprice_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/normalprice_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -17426,8 +17426,8 @@ try {
 } catch(e) {
   __bsend(""Error in Set Normal Price: "" + e.message);
 }
-"
-"/onApiError","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onApiError,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -17603,8 +17603,8 @@ try {
 } catch (e) {
   __bsend(""⚠️ Gateway error: "" + e.message);
 }
-"
-"/onAutoCheck","","false","","","","","","","// =========================================================
+",,false,
+/onAutoCheck,,,,,"// =========================================================
 // AUTO PAYMENT POLLER (step 2/2) - HexPay ka jawab handle karta hai
 //  PAID    -> /check -> /onCheck flow ko chalata hai (wallet credit)
 //  PENDING -> POLL_EVERY seconds baad dobara check
@@ -17668,8 +17668,8 @@ try {
     Bot.run({ command: ""/autocheck"", run_after: POLL_EVERY, options: { userId: uid, chatId: chat.chatid, order_id: orderId, attempt: attempt + 1 } });
   }
 } catch (err) {}
-"
-"/onBuyCheck","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onBuyCheck,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -18351,8 +18351,8 @@ try {
   } catch (e) {}
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Verification Exception:</b> "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/onBuyQR","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onBuyQR,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -18572,8 +18572,8 @@ try {
     parse_mode: ""HTML""
   });
 }
-"
-"/onCheck","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onCheck,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -19142,8 +19142,8 @@ try {
   } catch (e) {}
   __bsend(""⚠️ Error in verification check: "" + err.message);
 }
-"
-"/onDeepLinkPlanShow","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onDeepLinkPlanShow,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -19329,8 +19329,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Delay Callback Error: "" + err.message);
 }
-"
-"/onPreCheckoutQuery","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onPreCheckoutQuery,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -19479,8 +19479,8 @@ try {
     __bsend(""⚠️ PreCheckout Error: "" + err.message);
   } catch (e2) {}
 }
-"
-"/onPressQR","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onPressQR,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -19612,8 +19612,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Exception:</b> "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/onProfilePhoto","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onProfilePhoto,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -19800,8 +19800,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Profile Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/onQR","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onQR,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -20088,8 +20088,8 @@ try {
 } catch (e) {
   __bsend(""❌ FamGateway response error: "" + e.message);
 }
-"
-"/onQRExpire","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onQRExpire,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -20296,8 +20296,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Expiry Watcher Error: "" + err.message);
 }
-"
-"/onSuccessfulPayment","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onSuccessfulPayment,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -20561,8 +20561,8 @@ try {
 } catch (err) {
   try { __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Successful Payment Handler Error: "" + err.message, { parse_mode: ""HTML"" }); } catch (e2) {}
 }
-"
-"/onVerifyResult","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/onVerifyResult,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -20827,8 +20827,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Process Error: "" + err.message);
 }
-"
-"/onWebKeyError","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onWebKeyError,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -20985,8 +20985,8 @@ if (dataOptions) {
 
   Bot.sendMessageToChatWithId(adminId, adminAlertText);
 }
-"
-"/onWebKeyReceive","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/onWebKeyReceive,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -21594,8 +21594,8 @@ try {
 } catch (e) {
   __bsend(""❌ Error executing delivery pipeline: "" + e.message);
 }
-"
-"/oos","","false","","","","","/outofstock","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/oos,,,/outofstock,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -21758,8 +21758,8 @@ try {
   else __T.sendMessage({ chat_id: chatId, text: body, parse_mode: ""HTML"", reply_markup: markup });
   if (request && request.id) { try { Api.answerCallbackQuery({ callback_query_id: request.id, text: toast || ""OK"" }); } catch (e) {} }
 } catch (err) { __bsend(""⚠️ OOS panel error: "" + err.message); }
-"
-"/panelresellers","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/panelresellers,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -21894,8 +21894,8 @@ function specTxt(sp, key) {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/pause_coupon","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/pause_coupon,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -22004,8 +22004,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/pay_upi","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/pay_upi,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -22295,8 +22295,8 @@ try {
     try { __T.sendMessage({ chat_id: errChatId, text: ""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> <b>Error:</b> <code>"" + e.message + ""</code>"", parse_mode: ""HTML"" }); } catch (fatal) {}
   }
 }
-"
-"/post_maker","","false","","","","","post maker, postmaker","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/post_maker,,,"post maker, postmaker",,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -22987,8 +22987,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Post Maker Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/post_proof","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/post_proof,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -23242,8 +23242,8 @@ try {
 } catch (eP) {
   try { __T.sendMessage({ chat_id: Bot.getProperty(""owner_id"") || ""8777129138"", text: ""⚠️ Proof channel post FAILED (post_proof): "" + String(eP.message || eP) }); } catch (eN) {}
 }
-"
-"/press","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/press,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -23502,8 +23502,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ System Error in Keypad: "" + err.message);
 }
-"
-"/process_buy","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/process_buy,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -23925,8 +23925,8 @@ try {
 } catch(e) {
   __bsend(""Critical Execution Failure Module Error: "" + e.message);
 }
-"
-"/product_maintenance","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/product_maintenance,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -24042,8 +24042,8 @@ try {
   else __T.sendMessage({chat_id:chatId,text:body,parse_mode:""HTML"",reply_markup:markup});
   if (request && request.id) { try { Api.answerCallbackQuery({callback_query_id:request.id,text:""✅ Status updated""}); } catch(e){} }
 } catch(err) { __bsend(""⚠️ Maintenance panel error: ""+err.message); }
-"
-"/profile","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/profile,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -24170,8 +24170,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Profile Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/proof_err","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/proof_err,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -24246,11 +24246,11 @@ try {
     parse_mode: ""HTML""
   });
 } catch (e2) {}
-"
-"/proof_ok","","false","","","","","","","// Proof video post successful — pending fallback data clear kar do (fallback tab na chale).
+",,false,
+/proof_ok,,,,,"// Proof video post successful — pending fallback data clear kar do (fallback tab na chale).
 try { User.setProperty(""proof_pending"", null, ""string""); } catch (e) {}
-"
-"/refer","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/refer,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -24422,8 +24422,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Refer & Earn Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/rembal","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/rembal,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -24617,8 +24617,8 @@ if (requesterId === admin_id || isCoAdmin) {
 } else {
     __bsend(""<tg-emoji emoji-id='6219547832169273793'>❌</tg-emoji> You are not authorized to use this command."", { parse_mode: ""HTML"" });
 }
-"
-"/remcat","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/remcat,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -24772,8 +24772,8 @@ try {
 } catch (e) {
   __bsend(""Error in Remove Category: "" + e.message);
 }
-"
-"/remcat_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/remcat_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -24903,8 +24903,8 @@ try {
 } catch(e) {
   __bsend(""Error in Remove Category: "" + e.message);
 }
-"
-"/removekey","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/removekey,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25046,8 +25046,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/removepanelreseller","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/removepanelreseller,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25206,8 +25206,8 @@ function getPanels(uid) { var x = Bot.getProperty(""panel_reseller_"" + uid); re
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/removeplan","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/removeplan,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25423,8 +25423,8 @@ if (product.plans.length === 0) {
 }
 Bot.setProperty(""stored_products"", productList, ""json"");
 __bsend(feedback, { parse_mode: ""HTML"" });
-"
-"/removeproduct","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/removeproduct,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25551,8 +25551,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Remove Product Menu Error: "" + err.message);
 }
-"
-"/removereseller","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/removereseller,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25664,8 +25664,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/remstock_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/remstock_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -25790,8 +25790,8 @@ try {
 } catch (e) {
   __bsend(""Error: "" + e.message);
 }
-"
-"/reseller_upgrade","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/reseller_upgrade,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -25973,8 +25973,8 @@ var text =
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/resellerprice_id","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/resellerprice_id,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -26123,8 +26123,8 @@ try {
 } catch(e) {
   __bsend(""Error in Set Reseller Price: "" + e.message);
 }
-"
-"/role","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/role,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -26279,8 +26279,8 @@ try {
 } catch (err) {
   __bsend(""Error: "" + err.message);
 }
-"
-"/savepack","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/savepack,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -26375,8 +26375,8 @@ __bsend(""📦 **Emoji Pack Registration**\n\nPehle apne naye pack ka ek short n
 
 // Agle step par bhejne ke liye controller
 Bot.runCommand(""onGetPackName"");
-"
-"/select_id_product","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/select_id_product,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -26616,8 +26616,8 @@ try {
     });
   } catch(fatal){}
 }
-"
-"/send_stars_invoice","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/send_stars_invoice,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -26823,8 +26823,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Stars Invoice Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/set_bot_username","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_bot_username,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -26945,8 +26945,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_dailygift_price","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_dailygift_price,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27073,8 +27073,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_dailygift_price_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_dailygift_price_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27208,8 +27208,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_discount","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_discount,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27381,8 +27381,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_download_link_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_download_link_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27515,8 +27515,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_force_channel","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_force_channel,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27620,8 +27620,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> <b>Force Join Error:</b> <code>"" + err.message + ""</code>"", { parse_mode: ""HTML"" });
 }
-"
-"/set_hexupi_key","","false","","","","","/set_famgateway_key","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_hexupi_key,,,/set_famgateway_key,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27722,8 +27722,8 @@ try {
     { parse_mode: ""HTML"" }
   );
 } catch(e) { __bsend(""Config error: "" + e.message); }
-"
-"/set_how_link","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_how_link,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27842,8 +27842,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_how_link_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_how_link_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -27976,8 +27976,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_payment_binance","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_payment_binance,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28124,8 +28124,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_payment_binance_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_payment_binance_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28264,8 +28264,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_payment_upi","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_payment_upi,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28404,8 +28404,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_payment_upi_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_payment_upi_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28543,8 +28543,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_proof_channel","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_proof_channel,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28663,8 +28663,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_proof_link","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_proof_link,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28783,8 +28783,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_proof_link_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_proof_link_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -28917,8 +28917,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_proof_title","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_proof_title,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29033,8 +29033,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_refer_earn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_refer_earn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29166,8 +29166,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_refer_earn_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_refer_earn_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29306,8 +29306,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_reseller_price","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_reseller_price,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29424,8 +29424,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_support_link","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_support_link,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29556,8 +29556,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_support_link_btn","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_support_link_btn,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29690,8 +29690,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/set_update_link","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/set_update_link,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -29810,8 +29810,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/setdesc","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setdesc,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -30059,8 +30059,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ SetDesc Error: "" + String(err.message || err));
 }
-"
-"/setemoji","","false","","","","","","","// 😀 /setemoji OLD_ID | NEW — ek premium emoji ko poore bot me badal do (text + buttons dono)
+",,false,
+/setemoji,,,,,"// 😀 /setemoji OLD_ID | NEW — ek premium emoji ko poore bot me badal do (text + buttons dono)
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -30113,8 +30113,8 @@ try {
   say(""✅ <b>Emoji badal gaya</b>\n<code>"" + oldId + ""</code> ➜ <code>"" + newId + ""</code>\nAb poore bot me jahan ye emoji tha wahan naya lagega."");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /setemoji error: "" + e.message }); }
 
-"
-"/setexport","","false","","","","","","","// 📦 /setexport — apni code ZIP file bot me save karo (file bhejo, phir us file par REPLY karke /setexport)
+",,false,
+/setexport,,,,,"// 📦 /setexport — apni code ZIP file bot me save karo (file bhejo, phir us file par REPLY karke /setexport)
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -30158,8 +30158,8 @@ try {
   say(""✅ <b>Zip save ho gayi:</b> <code>"" + esc(doc.file_name || ""bot_code.zip"") + ""</code>\nAb <code>/exportbot</code> se kabhi bhi nikal sakte ho."");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /setexport error: "" + e.message }); }
 
-"
-"/setexporturl","","false","","","","","","","// 🔗 /setexporturl LINK — GitHub ki zip ka direct link set karo; /exportbot ab hamesha wahi latest zip bhejega
+",,false,
+/setexporturl,,,,,"// 🔗 /setexporturl LINK — GitHub ki zip ka direct link set karo; /exportbot ab hamesha wahi latest zip bhejega
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -30203,8 +30203,8 @@ try {
   say(""✅ Export link set ho gaya.\nAb <code>/exportbot</code> bhejo, latest zip aa jayegi."");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /setexporturl error: "" + e.message }); }
 
-"
-"/setmedia","","false","","","","","","","// =========================================================
+",,false,
+/setmedia,,,,,"// =========================================================
 // 🖼 /setmedia — Start / Shop screens par video, photo ya GIF attach karo (Admin panel se bhi khulta hai)
 //   /setmedia                -> panel (4 buttons: Start, Shop Now, Product List, All)
 //   /setmedia pick <slot>    -> slot = start | category | products | all
@@ -30309,8 +30309,8 @@ try {
 } catch (err) {
   try { Bot.sendMessage(""⚠️ SetMedia Error: "" + String(err.message || err)); } catch (e) {}
 }
-"
-"/setpanelpercent","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setpanelpercent,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -30470,8 +30470,8 @@ function ensurePanel(uid, key) {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/setpanelprice","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setpanelprice,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -30695,8 +30695,8 @@ function planSuffix(p) {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"/setprice","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setprice,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -30810,8 +30810,8 @@ try {
 } catch (err) {
     __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/setproductapi","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setproductapi,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -30919,8 +30919,8 @@ try {
   Bot.setProperty(""stored_products"",products,""json"");
   __bsend(""<tg-emoji emoji-id='5350447674971660988'>✅</tg-emoji> <b>Product API Updated</b>\nProduct: <code>""+String(products[idx].name)+""</code>\nAPI: <code>""+apiId+""</code>"",{parse_mode:""HTML""});
 } catch(e){__bsend(""⚠️ Product API Error: ""+e.message);}
-"
-"/setproductpid","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setproductpid,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -31061,8 +31061,8 @@ try {
     { parse_mode: ""HTML"" }
   );
 } catch (e) { __bsend(""⚠️ PID Error: "" + e.message); }
-"
-"/setresellerprice","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setresellerprice,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -31287,8 +31287,8 @@ __bsend(
   ""💵 ₹"" + oldP + "" → ₹"" + newPrice,
   { parse_mode: ""HTML"" }
 );
-"
-"/settext","","false","","","","","","","// ✏️ /settext OLD | NEW — bot ke kisi bhi section ka text badlo (premium emoji seedha type kar sakte ho)
+",,false,
+/settext,,,,,"// ✏️ /settext OLD | NEW — bot ke kisi bhi section ka text badlo (premium emoji seedha type kar sakte ho)
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -31340,8 +31340,8 @@ try {
   say(""✅ <b>Text badal gaya</b> (#"" + ((found >= 0 ? found : L.length - 1) + 1) + "")\n\n<b>Purana:</b> <code>"" + esc(oldT).slice(0, 300) + ""</code>\n<b>Naya:</b> <code>"" + esc(newT).slice(0, 500) + ""</code>\n\nAb ye har jagah apne aap lagega. Check karne ke liye /start bhejo."");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /settext error: "" + e.message }); }
 
-"
-"/setvideo","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/setvideo,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -31523,8 +31523,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ SetVideo Error: "" + String(err.message || err));
 }
-"
-"/start","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/start,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -32905,8 +32905,8 @@ try {
 } catch (err) {
   __bsend(""Error in handling: "" + err.message);
 }
-"
-"/support","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/support,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -33062,8 +33062,8 @@ try {
   });
 
 } catch (err) {}
-"
-"/textedit","","false","","","","","","","// ✏️ /textedit — ADMIN GUI: Section -> poora message ek baar me badlo (premium emoji + bold) -> Reset to default
+",,false,
+/textedit,,,,,"// ✏️ /textedit — ADMIN GUI: Section -> poora message ek baar me badlo (premium emoji + bold) -> Reset to default
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -33223,8 +33223,8 @@ try {
   else { User.setProperty(""textedit_pending"", null, ""json""); showSections(); }
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /textedit error: "" + e.message }); }
 
-"
-"/texthelp","","false","","","","","","","// ❓ /texthelp — text edit aur export ke saare commands
+",,false,
+/texthelp,,,,,"// ❓ /texthelp — text edit aur export ke saare commands
 try {
   var ownerId = String(Bot.getProperty(""owner_id"") || ""8777129138"");
   var uid = String(chat.chatid);
@@ -33272,8 +33272,8 @@ try {
     ""<code>/setexporturl LINK</code> — GitHub zip link set karo (hamesha latest zip)"");
 } catch (e) { Api.sendMessage({ chat_id: chat.chatid, text: ""⚠️ /texthelp error: "" + e.message }); }
 
-"
-"/toggle_maintenance","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/toggle_maintenance,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -33394,8 +33394,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/toggle_reseller_system","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/toggle_reseller_system,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -33514,8 +33514,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/transfer_ownership","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/transfer_ownership,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -33653,8 +33653,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Error: "" + err.message);
 }
-"
-"/vid_sent","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/vid_sent,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -33740,8 +33740,8 @@ try {
     });
   }
 } catch (err2) {}
-"
-"/view_keys_list","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/view_keys_list,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -33935,8 +33935,8 @@ try {
 } catch (err) {
   __bsend(""⚠️ Rendering Keys List Mismatch: "" + err.message);
 }
-"
-"/view_rem_stock","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/view_rem_stock,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -34064,8 +34064,8 @@ try {
 } catch (e) {
   __bsend(""Error: "" + e.message);
 }
-"
-"/viewpack","","false","","","","","","","// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
+",,false,
+/viewpack,,,,,"// 🧩 MESSAGE TEMPLATE ENGINE: admin ne poora message badla ho to {name} {balance} jaise placeholders bharke wahi bhejta hai
 var __TPL = null;
 function __tplMap() {
   if (__TPL !== null) { return __TPL; }
@@ -34261,8 +34261,8 @@ for (var i = 0; i < packStorage.length; i++) {
 }
 
 __bsend(listMessage, { parse_mode: ""HTML"" });
-"
-"/viewprod","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+/viewprod,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -34610,8 +34610,8 @@ try {
 } catch (err) {
   __bsend(""<tg-emoji emoji-id='6093854128193152827'>⚠️</tg-emoji> View Product Error: "" + err.message, { parse_mode: ""HTML"" });
 }
-"
-"sendBroadcastMsg","","false","","","","","","","// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
+",,false,
+sendBroadcastMsg,,,,,"// ✏️ TEXT-EDIT ENGINE: admin ne /settext se jo badlav rakhe, wo har bheje gaye message/button par apne aap lagte hain.
 var __TXO = null;
 function __txo() {
   if (__TXO !== null) return __TXO;
@@ -34705,4 +34705,4 @@ try {
 } catch (err) {
   // 
 }
-"
+",,false,
